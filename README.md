@@ -23,13 +23,13 @@ HTML, CSS, JavaScript, lecture de fichiers Excel dans le navigateur.
 
 ## Captures d'écran
 
-**Pics d'appels importés depuis Excel**
+**Pics appels importés depuis Excel**
 
-![Pics d'appels](captures/pics-d%27appels.png)
+![Pics d'appels](captures/pics-appels.png)
 
-**Créneaux de pause**
+**Creneaux de pause**
 
-![Créneaux de pause](captures/Cr%C3%A9neaux-de-pause.png)
+![Créneaux de pause](captures/Creneaux-de-pause.png)
 
 **Planning des pauses généré**
 
